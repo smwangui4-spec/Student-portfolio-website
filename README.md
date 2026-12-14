@@ -21,6 +21,7 @@ Open `index.html` in a browser.
 - Update **Learning** with courses or certifications only after completing or earning them.
 - Add a professional email address if you want visitors to contact you by email.
 - Update the Instagram link in the contact section if your preferred contact channel changes.
+- The contact section links to the GitHub profile `smwangui4-spec`.
 - Replace `assets/cybersecurity-profile.svg` with a professional portrait if you prefer a personal photo.
 - Update the page title and description in `index.html` if your preferred role wording changes.
 
