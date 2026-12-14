@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Cybersecurity profile illustration</title>
+  <desc id="desc">A stylized portrait silhouette framed by a green security shield and subtle network lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#172329"/>
+      <stop offset="1" stop-color="#0b0f12"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c2f970"/>
+      <stop offset="1" stop-color="#6f9d37"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c2f970" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="600" rx="300" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="274" fill="url(#grid)" stroke="#c2f970" stroke-opacity=".28" stroke-width="2"/>
+  <g fill="none" stroke="#c2f970" stroke-opacity=".35" stroke-width="2">
+    <path d="M70 190h100l38 38M430 137h-67l-32 32M82 397h92l40-40M444 424h-77l-33-33"/>
+    <circle cx="70" cy="190" r="5" fill="#c2f970"/><circle cx="430" cy="137" r="5" fill="#c2f970"/>
+    <circle cx="82" cy="397" r="5" fill="#c2f970"/><circle cx="444" cy="424" r="5" fill="#c2f970"/>
+  </g>
+  <path d="M300 91 452 150v111c0 105-63 186-152 235-89-49-152-130-152-235V150z" fill="#10191d" stroke="url(#shield)" stroke-width="8"/>
+  <path d="M300 113 431 163v98c0 89-51 160-131 207-80-47-131-118-131-207v-98z" fill="#c2f970" fill-opacity=".055"/>
+  <path d="M222 264c0-48 34-83 78-83s78 35 78 83v18H222z" fill="#c2f970" fill-opacity=".84"/>
+  <path d="M179 405c7-61 48-100 121-100s114 39 121 100c-34 34-76 60-121 87-45-27-87-53-121-87z" fill="#c2f970" fill-opacity=".84"/>
+  <path d="M267 265h66v28c0 15-14 27-33 27s-33-12-33-27z" fill="#6f9d37"/>
+  <path d="M300 349v58m-22-29h44" stroke="#0b0f12" stroke-linecap="round" stroke-width="8" opacity=".8"/>
+  <circle cx="300" cy="349" r="17" fill="#0b0f12" opacity=".8"/>
+  <path d="M300 357v50" stroke="#c2f970" stroke-linecap="round" stroke-width="6"/>
+</svg>
+
