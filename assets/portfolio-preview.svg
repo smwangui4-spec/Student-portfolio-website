@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Samuel Mwaura | Cybersecurity Student</title>
+  <desc id="desc">Portfolio preview with a cybersecurity student profile, green terminal accents, and the phrase Building for defense.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10191d"/>
+      <stop offset="1" stop-color="#0b0f12"/>
+    </linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#c2f970" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1020" cy="270" r="252" fill="#c2f970" fill-opacity=".035"/>
+  <path d="M0 584h1200" stroke="#c2f970" stroke-opacity=".25"/>
+  <rect x="76" y="68" width="46" height="46" rx="12" fill="#c2f970"/>
+  <text x="99" y="101" fill="#0b0f12" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">S.</text>
+  <text x="140" y="99" fill="#e9eee8" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">SAMUEL MWAURA</text>
+  <rect x="78" y="186" width="13" height="13" rx="7" fill="#c2f970"/>
+  <text x="107" y="198" fill="#c2f970" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">CYBERSECURITY STUDENT</text>
+  <text x="76" y="292" fill="#d0fa91" font-family="Arial,sans-serif" font-size="61" font-weight="700">Thinking like an attacker.</text>
+  <text x="76" y="374" fill="#f4f6f2" font-family="Arial,sans-serif" font-size="61" font-weight="700">Building for defense.</text>
+  <path d="M78 404h270" stroke="#c2f970" stroke-width="5"/>
+  <text x="78" y="463" fill="#aab8ae" font-family="Arial,sans-serif" font-size="23">Network security · Ethical testing · Application security</text>
+  <g transform="translate(830 120)">
+    <circle cx="145" cy="175" r="151" fill="#10191d" stroke="#c2f970" stroke-opacity=".45" stroke-width="2"/>
+    <path d="M145 43 246 82v74c0 70-42 124-101 157-59-33-101-87-101-157V82z" fill="#121d20" stroke="#c2f970" stroke-width="6"/>
+    <path d="M145 67 224 98v59c0 53-31 96-79 124-48-28-79-71-79-124V98z" fill="#c2f970" fill-opacity=".08"/>
+    <circle cx="145" cy="132" r="39" fill="#c2f970" fill-opacity=".85"/>
+    <path d="M84 232c6-45 27-70 61-70s55 25 61 70c-17 18-38 34-61 48-23-14-44-30-61-48z" fill="#c2f970" fill-opacity=".85"/>
+  </g>
+  <text x="78" y="594" fill="#899a8e" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">LEARN CONTINUOUSLY  /  TEST RESPONSIBLY  /  DEFEND THOUGHTFULLY</text>
+</svg>
+
