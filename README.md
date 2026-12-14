@@ -23,17 +23,23 @@ Open `index.html` in a browser.
 - Update the Instagram link in the contact section if your preferred contact channel changes.
 - Replace `assets/cybersecurity-profile.svg` with a professional portrait if you prefer a personal photo.
 - Update the page title and description in `index.html` if your preferred role wording changes.
-- After publishing, set the Open Graph and Twitter image URLs in `index.html` to the full HTTPS URL for `assets/portfolio-preview.svg` so social platforms can fetch the preview image.
 
 Do not publish client data, credentials, or details from security work that you are not authorized to disclose.
 
-## Publish online
+## Publish with this repository
 
-One simple option is GitHub Pages:
+1. Open this repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select `main` and `/ (root)`, then save.
+4. Wait for the Pages deployment to finish and open the published URL shown in Settings → Pages.
+5. After publishing, set the Open Graph and Twitter image URLs in `index.html` to the full HTTPS URL for `assets/portfolio-preview.svg`. Add the live site URL as the canonical URL when one is available.
 
-1. Create a GitHub repository and add `index.html`, `styles.css`, `script.js`, and the `assets/` folder.
-2. In the repository, open **Settings → Pages**.
-3. Choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
-4. When deployment completes, GitHub Pages will show the public site URL in the Pages settings.
+The profile illustration, favicon, and social preview are in `assets/`. Replace the illustration with a personal portrait if you want the portfolio to feel more personal. If a social platform does not accept SVG previews, export the preview artwork as a PNG and use its public HTTPS URL.
 
-You can also upload the three site files to any static web host.
+## Keep project details verifiable
+
+- Link each project to its source code or a public write-up when it is ready.
+- Include setup steps, supported environments, example output, and limitations for technical projects.
+- Publish only work you are authorized to share. Do not include credentials, client data, or sensitive findings.
+- List a course or certification only after completing or earning it, with a date and verification link where available.
+
