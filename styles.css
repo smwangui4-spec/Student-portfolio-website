@@ -720,11 +720,6 @@ h2 {
   letter-spacing: 0.06em;
 }
 
-.project-arrow {
-  color: var(--green);
-  font-size: 18px;
-}
-
 .projects-footnote {
   margin: 20px 0 0;
   color: var(--muted);
@@ -833,38 +828,10 @@ h2 {
   gap: 12px;
 }
 
-.contact-placeholder {
-  border-style: dashed;
-  background: rgba(198, 154, 114, 0.08);
-  color: var(--green);
-  cursor: default;
-  font-family: var(--mono);
-  font-size: 10px;
-}
-
 .contact-hint {
   color: var(--muted);
   font-family: var(--mono);
   font-size: 9px;
-}
-
-.social-placeholder {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 37px;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 9px;
-}
-
-.social-placeholder a {
-  transition: color 160ms ease;
-}
-
-.social-placeholder a:hover,
-.social-placeholder a:focus-visible {
-  color: var(--green);
 }
 
 .site-footer {
@@ -1184,10 +1151,6 @@ h2 {
     width: 100%;
   }
 
-  .social-placeholder {
-    flex-direction: column;
-    gap: 4px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1633,14 +1596,6 @@ h2 {
   background: rgba(194, 249, 112, 0.035);
 }
 
-.project-arrow {
-  transition: transform 180ms ease;
-}
-
-.project-card:hover .project-arrow {
-  transform: translate(2px, -2px);
-}
-
 .projects-footnote {
   font-size: 10px;
 }
@@ -2005,6 +1960,36 @@ h2 {
   grid-template-columns: 42px minmax(0, 1fr) auto;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.project-link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid rgba(194, 249, 112, 0.24);
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.project-link:hover {
+  border-color: var(--green);
+  background: rgba(194, 249, 112, 0.07);
+}
+
+.project-link span {
+  color: var(--green);
+}
+
 .project-status {
   color: var(--green);
   font-family: var(--mono);
@@ -2039,7 +2024,21 @@ h2 {
     grid-template-columns: 25px minmax(0, 1fr) auto;
   }
 
+  .project-status {
+    font-size: 8px;
+  }
+
   .credential-plus {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .project-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .project-number {
     display: none;
   }
 }
@@ -2245,3 +2244,4 @@ html[data-theme="light"] .button-primary {
     grid-template-columns: 1fr;
   }
 }
+
