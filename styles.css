@@ -1675,7 +1675,8 @@ h2 {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 
-.instagram-mark {
+.instagram-mark,
+.github-mark {
   display: grid;
   width: 22px;
   height: 22px;
@@ -1685,6 +1686,12 @@ h2 {
   color: var(--green);
   font-size: 18px;
   line-height: 1;
+}
+
+.github-mark {
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 700;
 }
 
 .instagram-handle {
@@ -1988,6 +1995,10 @@ h2 {
 
 .project-link span {
   color: var(--green);
+}
+
+.project-tags span {
+  font-size: 10px;
 }
 
 .project-status {
