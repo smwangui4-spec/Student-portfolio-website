@@ -34,19 +34,42 @@ if (menuToggle && siteNav) {
 }
 
 if (themeToggle) {
-  themeToggle.addEventListener("click", () => {
-    const isLight = document.documentElement.dataset.theme !== "light";
+  const themeStorageKey = "samuel-portfolio-theme";
+  const applyTheme = (theme) => {
+    const isLight = theme === "light";
     document.documentElement.dataset.theme = isLight ? "light" : "dark";
     themeToggle.setAttribute("aria-pressed", String(isLight));
     themeToggle.setAttribute(
       "aria-label",
       `Switch to ${isLight ? "dark" : "light"} theme`
     );
-    themeToggle.innerHTML = `<span aria-hidden="true">◐</span> ${isLight ? "Dark" : "Light"} theme`;
+    const label = document.createElement("span");
+    label.setAttribute("aria-hidden", "true");
+    label.textContent = "◐";
+    themeToggle.replaceChildren(label, document.createTextNode(` ${isLight ? "Dark" : "Light"} theme`));
     document.querySelector('meta[name="theme-color"]')?.setAttribute(
       "content",
-      isLight ? "#f4f7f3" : "#0b0f12"
+      isLight ? "#f5f8f4" : "#0b0f12"
     );
+  };
+
+  let savedTheme = null;
+  try {
+    savedTheme = window.localStorage.getItem(themeStorageKey);
+  } catch {
+    // Storage can be unavailable in restricted browser contexts.
+  }
+  const systemPrefersLight = window.matchMedia?.("(prefers-color-scheme: light)").matches;
+  applyTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : systemPrefersLight ? "light" : "dark");
+
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+    applyTheme(nextTheme);
+    try {
+      window.localStorage.setItem(themeStorageKey, nextTheme);
+    } catch {
+      // Keep the theme usable when storage is unavailable.
+    }
   });
 }
 
@@ -90,3 +113,4 @@ if (contactForm instanceof HTMLFormElement) {
     window.location.href = `mailto:samimwash46@gmail.com?subject=${subject}&body=${encodedBody}`;
   });
 }
+
